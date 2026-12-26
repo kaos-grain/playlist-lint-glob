@@ -1,0 +1,1 @@
+Checks M3U playlist track paths matched by a directory glob, summarizes existing versus missing files, and terminates cleanly when piped with SIGPIPE.
